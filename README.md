@@ -3,4 +3,37 @@
 
 This is a simple readme file
 
-## Heading
+## HEADING 2
+
+just some updates on a branch
+
+
+Types of merges
+
+- Fast-forward
+  simplest case
+  Like never branched (Commits on destination)
+  Can be disabled
+
+
+- Automatic
+  Non-conflicting merge detected
+  preserves both timelines
+  merge commit on destination
+  
+  
+- Manual 
+  Automatic merge not possible
+  Conflicting merge state
+  Changes saved in merge commit
+  
+ Special markers
+ 
+ - Like "pointers"
+ 
+ - HEAD
+   - points to last commit of current branched
+   - Can be moved(Advanced)
+   
+   
+ 
