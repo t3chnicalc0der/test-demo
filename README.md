@@ -5,8 +5,7 @@ This is a simple readme file
 
 ## HEADING 2
 
-
-This is bound to cause trouble
+just something going on
 
 Types of merges
 
@@ -34,6 +33,7 @@ Types of merges
  - HEAD
    - points to last commit of current branched
    - Can be moved(Advanced)
+   
    
    
  
